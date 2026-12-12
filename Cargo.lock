@@ -3538,6 +3538,7 @@ dependencies = [
  "tauri-plugin",
  "thiserror 2.0.20",
  "url",
+ "windows",
 ]
 
 [[package]]

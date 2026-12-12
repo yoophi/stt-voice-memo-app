@@ -10,7 +10,10 @@ use tauri::{
 };
 
 mod commands;
-#[cfg(desktop)]
+#[cfg(all(desktop, windows))]
+#[path = "windows_recorder.rs"]
+mod desktop;
+#[cfg(all(desktop, not(windows)))]
 mod desktop;
 mod error;
 #[cfg(mobile)]
